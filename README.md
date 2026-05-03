@@ -126,7 +126,7 @@ Updated monthly with an honest assessment of what has been completed, what is be
 
 I write about the intersection of law, regulation, and AI systems. If you're working in AI safety, AI governance, or responsible AI and want to compare notes:
 
-- **LinkedIn:** *(add link)*
+- **LinkedIn: https://www.linkedin.com/in/bernardo-e-rocha-/
 - **Substack / Blog:** *(add link when live)*
 
 ---
